@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 158" width="100%" role="img" aria-label="Ayprojex - ENGINEERING STUDIO">
+  <defs>
+    <linearGradient id="cbg-ayprojex-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+    <radialGradient id="cglow-ayprojex-light" cx="0%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cclip-ayprojex-light">
+      <rect x="1" y="1" width="428" height="156" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .live-dot { animation: dotPulse 2.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .live-dot { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#cclip-ayprojex-light)">
+    <rect x="0" y="0" width="430" height="158" rx="14" fill="url(#cbg-ayprojex-light)" />
+    <rect x="0" y="0" width="260" height="130" fill="url(#cglow-ayprojex-light)" />
+    <rect x="0" y="0" width="430" height="2" fill="#2563eb" opacity="0.75" />
+  </g>
+  <rect x="1" y="1" width="428" height="156" rx="14" fill="none" stroke="#d8dee4" stroke-width="1.2" />
+
+  <!-- Top Row: Icon + Title + Domain -->
+  <g transform="translate(22, 20)">
+    <rect x="0" y="0" width="38" height="38" rx="10" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+    <g transform="translate(7, 7)">
+      
+      <polygon points="12,3.5 20,8 20,16 12,20.5 4,16 4,8" stroke="#2563eb" stroke-width="1.6" fill="none"/>
+      <polyline points="4,8 12,12.5 20,8" stroke="#2563eb" stroke-width="1.4" fill="none"/>
+      <line x1="12" y1="12.5" x2="12" y2="20.5" stroke="#2563eb" stroke-width="1.4"/>
+    
+    </g>
+
+    <text x="50" y="15" class="mono" font-size="9.5" font-weight="700" fill="#2563eb" letter-spacing="0.8">ENGINEERING STUDIO</text>
+    <text x="50" y="34" class="sans" font-size="18" font-weight="700" fill="#0f172a">Ayprojex</text>
+  </g>
+
+  <!-- Live link badge top right -->
+  <g transform="translate(408, 30)">
+    <circle class="live-dot" cx="-99" cy="-3.5" r="3" fill="#2563eb" />
+    <text x="0" y="0" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">ayprojex.com ↗</text>
+  </g>
+
+  <!-- Description -->
+  <text x="22" y="82" class="sans" font-size="12.5" fill="#475569">Software, AI &amp; data engineering studio helping</text>
+  <text x="22" y="100" class="sans" font-size="12.5" fill="#475569">teams ship products, tools &amp; automation.</text>
+
+  <!-- Stack chips -->
+  
+    <g transform="translate(22, 118)">
+      <rect x="0" y="0" width="94" height="22" rx="6" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+      <text x="47" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">Product Eng</text>
+    </g>
+    <g transform="translate(123, 118)">
+      <rect x="0" y="0" width="122" height="22" rx="6" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+      <text x="61" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">AI &amp; Automation</text>
+    </g>
+    <g transform="translate(252, 118)">
+      <rect x="0" y="0" width="54" height="22" rx="6" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+      <text x="27" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">Data</text>
+    </g>
+</svg>

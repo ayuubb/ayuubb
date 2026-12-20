@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 78" width="100%" role="img" aria-label="Contact Ayub Maulana at Ayprojex">
+  <defs>
+    <linearGradient id="fbg-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0b101b" />
+    </linearGradient>
+    <linearGradient id="fline-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <clipPath id="fclip-dark">
+      <rect x="1" y="1" width="878" height="76" rx="14" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes waveShift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-24px); }
+    }
+    .wave { animation: waveShift 7s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .wave { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#fclip-dark)">
+    <rect x="0" y="0" width="880" height="78" rx="14" fill="url(#fbg-dark)" />
+    <path class="wave" d="M-40,58 Q140,34 320,56 T680,54 T960,52 L960,90 L-40,90 Z" fill="url(#fline-dark)" opacity="0.09" />
+    <rect x="0" y="75.5" width="880" height="2.5" fill="url(#fline-dark)" opacity="0.8" />
+  </g>
+  <rect x="1" y="1" width="878" height="76" rx="14" fill="none" stroke="#232c3d" stroke-width="1.2" />
+
+  <text x="440" y="34" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#f8fafc">
+    Have a product, AI workflow, or engineering challenge in mind?
+  </text>
+  <text x="440" y="56" text-anchor="middle" class="mono" font-size="11.5" fill="#94a3b8">
+    ayprojex.com/en/start-project  ·  hello@ayprojex.com  ·  Malang, Indonesia
+  </text>
+</svg>

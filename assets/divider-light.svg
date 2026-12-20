@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 12" width="100%" role="presentation">
+  <defs>
+    <linearGradient id="divBase-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d8dee4" stop-opacity="0" />
+      <stop offset="20%" stop-color="#d8dee4" stop-opacity="1" />
+      <stop offset="80%" stop-color="#d8dee4" stop-opacity="1" />
+      <stop offset="100%" stop-color="#d8dee4" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="divBeam-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes sweep {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(920px); }
+    }
+    .beam { animation: sweep 4.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .beam { animation: none; }
+    }
+  </style>
+  <rect x="0" y="5.5" width="880" height="1" fill="url(#divBase-light)" />
+  <rect class="beam" x="0" y="5" width="220" height="2" rx="1" fill="url(#divBeam-light)" />
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 158" width="100%" role="img" aria-label="AyClip - VIDEO WORKFLOW">
+  <defs>
+    <linearGradient id="cbg-ayclip-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+    <radialGradient id="cglow-ayclip-light" cx="0%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cclip-ayclip-light">
+      <rect x="1" y="1" width="428" height="156" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .live-dot { animation: dotPulse 2.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .live-dot { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#cclip-ayclip-light)">
+    <rect x="0" y="0" width="430" height="158" rx="14" fill="url(#cbg-ayclip-light)" />
+    <rect x="0" y="0" width="260" height="130" fill="url(#cglow-ayclip-light)" />
+    <rect x="0" y="0" width="430" height="2" fill="#0284c7" opacity="0.75" />
+  </g>
+  <rect x="1" y="1" width="428" height="156" rx="14" fill="none" stroke="#d8dee4" stroke-width="1.2" />
+
+  <!-- Top Row: Icon + Title + Domain -->
+  <g transform="translate(22, 20)">
+    <rect x="0" y="0" width="38" height="38" rx="10" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+    <g transform="translate(7, 7)">
+      
+      <rect x="3.5" y="5.5" width="17" height="13" rx="2.5" stroke="#0284c7" stroke-width="1.6" fill="none"/>
+      <polygon points="10,9.2 15.5,12 10,14.8" fill="#0284c7"/>
+      <line x1="7" y1="15.5" x2="7" y2="15.5" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+    
+    </g>
+
+    <text x="50" y="15" class="mono" font-size="9.5" font-weight="700" fill="#0284c7" letter-spacing="0.8">VIDEO WORKFLOW</text>
+    <text x="50" y="34" class="sans" font-size="18" font-weight="700" fill="#0f172a">AyClip</text>
+  </g>
+
+  <!-- Live link badge top right -->
+  <g transform="translate(408, 30)">
+    <circle class="live-dot" cx="-86" cy="-3.5" r="3" fill="#0284c7" />
+    <text x="0" y="0" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">ayclip.com ↗</text>
+  </g>
+
+  <!-- Description -->
+  <text x="22" y="82" class="sans" font-size="12.5" fill="#475569">End-to-end video pipeline connecting web UI,</text>
+  <text x="22" y="100" class="sans" font-size="12.5" fill="#475569">APIs, auth, durable queues &amp; S3 media storage.</text>
+
+  <!-- Stack chips -->
+  
+    <g transform="translate(22, 118)">
+      <rect x="0" y="0" width="66" height="22" rx="6" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+      <text x="33" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">Next.js</text>
+    </g>
+    <g transform="translate(95, 118)">
+      <rect x="0" y="0" width="66" height="22" rx="6" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+      <text x="33" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">FastAPI</text>
+    </g>
+    <g transform="translate(168, 118)">
+      <rect x="0" y="0" width="87" height="22" rx="6" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+      <text x="43.5" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">PostgreSQL</text>
+    </g>
+    <g transform="translate(262, 118)">
+      <rect x="0" y="0" width="59" height="22" rx="6" fill="#f1f5f9" stroke="#dbe4ee" stroke-width="1" />
+      <text x="29.5" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">FFmpeg</text>
+    </g>
+</svg>

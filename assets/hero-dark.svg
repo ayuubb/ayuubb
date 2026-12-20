@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="100%" role="img" aria-label="Ayub Maulana - Fullstack and AI Product Engineer">
+  <defs>
+    <linearGradient id="bgGrad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="titleGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </linearGradient>
+    <linearGradient id="pipeGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <radialGradient id="orb1-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#243044" opacity="0.55" />
+    </pattern>
+    <clipPath id="cardClip-dark">
+      <rect x="1" y="1" width="878" height="238" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(18px, -10px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-16px, 12px); }
+    }
+    @keyframes pulseRing {
+      0% { r: 4; opacity: 0.9; }
+      70% { r: 9; opacity: 0; }
+      100% { r: 9; opacity: 0; }
+    }
+    @keyframes flowDash {
+      to { stroke-dashoffset: -24; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+
+    .orb-a { animation: floatA 9s ease-in-out infinite; }
+    .orb-b { animation: floatB 11s ease-in-out infinite; }
+    .pulse-ring { animation: pulseRing 2.2s ease-out infinite; }
+    .flow-line { stroke-dasharray: 5 7; animation: flowDash 1.4s linear infinite; }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    .n1 { animation: nodeGlow 3.2s ease-in-out infinite 0s; }
+    .n2 { animation: nodeGlow 3.2s ease-in-out infinite 0.8s; }
+    .n3 { animation: nodeGlow 3.2s ease-in-out infinite 1.6s; }
+    .n4 { animation: nodeGlow 3.2s ease-in-out infinite 2.4s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb-a, .orb-b, .pulse-ring, .flow-line, .cursor, .n1, .n2, .n3, .n4 { animation: none; }
+    }
+  </style>
+
+  <!-- Base container -->
+  <g clip-path="url(#cardClip-dark)">
+    <rect x="0" y="0" width="880" height="240" rx="16" fill="url(#bgGrad-dark)" />
+    <rect x="0" y="0" width="880" height="240" fill="url(#dotGrid-dark)" />
+
+    <!-- Animated ambient orbs -->
+    <circle class="orb-a" cx="140" cy="40" r="190" fill="url(#orb1-dark)" />
+    <circle class="orb-b" cx="740" cy="200" r="210" fill="url(#orb2-dark)" />
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="880" height="2.5" fill="url(#pipeGrad-dark)" opacity="0.85" />
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="878" height="238" rx="16" fill="none" stroke="#232c3d" stroke-width="1.2" />
+
+  <!-- LEFT COLUMN: Identity & Positioning -->
+  <!-- Status pill -->
+  <g transform="translate(36, 32)">
+    <rect x="0" y="0" width="276" height="26" rx="13" fill="#0d2420" stroke="#134e4a" stroke-width="1" />
+    <circle class="pulse-ring" cx="16" cy="13" r="4" fill="#34d399" />
+    <circle cx="16" cy="13" r="3.6" fill="#34d399" />
+    <text x="29" y="17" class="mono" font-size="10.5" font-weight="600" fill="#5eead4" letter-spacing="0.5">SHIPPING AT AYPROJEX · MALANG, ID</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="36" y="106" class="sans" font-size="38" font-weight="800" fill="url(#titleGrad-dark)" letter-spacing="-0.8">Ayub Maulana</text>
+
+  <!-- Role Subtitle -->
+  <text x="36" y="136" class="sans" font-size="14.5" font-weight="500" fill="#94a3b8">
+    Fullstack &amp; AI Product Engineer · SaaS, LLMs &amp; Automation
+  </text>
+
+  <!-- Capability Chips -->
+  <g transform="translate(36, 160)">
+    <rect x="0" y="0" width="136" height="28" rx="8" fill="#131c2e" stroke="#24324a" stroke-width="1" />
+    <circle cx="15" cy="14" r="3" fill="#38bdf8" />
+    <text x="26" y="18" class="mono" font-size="11" font-weight="500" fill="#cbd5e1">Product Eng</text>
+
+    <rect x="146" y="0" width="142" height="28" rx="8" fill="#131c2e" stroke="#24324a" stroke-width="1" />
+    <circle cx="161" cy="14" r="3" fill="#818cf8" />
+    <text x="172" y="18" class="mono" font-size="11" font-weight="500" fill="#cbd5e1">LLM Workflows</text>
+
+    <rect x="298" y="0" width="132" height="28" rx="8" fill="#131c2e" stroke="#24324a" stroke-width="1" />
+    <circle cx="313" cy="14" r="3" fill="#34d399" />
+    <text x="324" y="18" class="mono" font-size="11" font-weight="500" fill="#cbd5e1">5+ Yrs Exp</text>
+  </g>
+
+  <!-- Subtle bottom mono prompt -->
+  <g transform="translate(36, 212)">
+    <text x="0" y="0" class="mono" font-size="11" fill="#64748b">$ focus --from=interface --to=production --quality=deterministic</text>
+    <rect class="cursor" x="428" y="-10" width="7" height="12" rx="1.5" fill="#38bdf8" />
+  </g>
+
+  <!-- RIGHT COLUMN: Animated Architecture Pipeline Widget -->
+  <g transform="translate(534, 28)">
+    <rect x="0" y="0" width="310" height="184" rx="12" fill="#0f172a" stroke="#232c3d" stroke-width="1" opacity="0.96" />
+
+    <!-- Window chrome -->
+    <circle cx="16" cy="16" r="3.5" fill="#f87171" opacity="0.85" />
+    <circle cx="28" cy="16" r="3.5" fill="#fbbf24" opacity="0.85" />
+    <circle cx="40" cy="16" r="3.5" fill="#34d399" opacity="0.85" />
+    <text x="56" y="19.5" class="mono" font-size="10" fill="#64748b">delivery.pipeline.ts</text>
+    <line x1="0" y1="30" x2="310" y2="30" stroke="#1b2434" stroke-width="1" />
+
+    <!-- Animated connector paths -->
+    <path class="flow-line" d="M 80 72 L 155 72 L 155 128 L 230 128" fill="none" stroke="url(#pipeGrad-dark)" stroke-width="1.8" />
+    <path class="flow-line" d="M 80 128 L 155 128 L 155 72 L 230 72" fill="none" stroke="#232c3d" stroke-width="1.2" opacity="0.7" />
+
+    <!-- Node 1: UI -->
+    <g class="n1" transform="translate(18, 48)">
+      <rect x="0" y="0" width="114" height="46" rx="9" fill="#131c2e" stroke="#38bdf8" stroke-width="1" />
+      <text x="12" y="19" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8">01 · INTERFACE</text>
+      <text x="12" y="35" class="sans" font-size="10.5" fill="#94a3b8">React · Next · TS</text>
+    </g>
+
+    <!-- Node 2: AI & API -->
+    <g class="n2" transform="translate(178, 48)">
+      <rect x="0" y="0" width="114" height="46" rx="9" fill="#131c2e" stroke="#818cf8" stroke-width="1" />
+      <text x="12" y="19" class="mono" font-size="10.5" font-weight="700" fill="#818cf8">02 · AI &amp; API</text>
+      <text x="12" y="35" class="sans" font-size="10.5" fill="#94a3b8">FastAPI · LLMs</text>
+    </g>
+
+    <!-- Node 3: Data -->
+    <g class="n3" transform="translate(18, 108)">
+      <rect x="0" y="0" width="114" height="46" rx="9" fill="#131c2e" stroke="#60a5fa" stroke-width="1" />
+      <text x="12" y="19" class="mono" font-size="10.5" font-weight="700" fill="#60a5fa">03 · DATA</text>
+      <text x="12" y="35" class="sans" font-size="10.5" fill="#94a3b8">Postgres · S3</text>
+    </g>
+
+    <!-- Node 4: Ship -->
+    <g class="n4" transform="translate(178, 108)">
+      <rect x="0" y="0" width="114" height="46" rx="9" fill="#131c2e" stroke="#34d399" stroke-width="1" />
+      <text x="12" y="19" class="mono" font-size="10.5" font-weight="700" fill="#34d399">04 · SHIP</text>
+      <text x="12" y="35" class="sans" font-size="10.5" fill="#94a3b8">Docker · CI/CD</text>
+    </g>
+
+    <!-- Bottom status line inside widget -->
+    <text x="18" y="172" class="mono" font-size="9.5" fill="#64748b">tests: vitest + playwright</text>
+    <text x="292" y="172" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#34d399">● PASSING</text>
+  </g>
+</svg>
