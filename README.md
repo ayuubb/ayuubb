@@ -83,14 +83,14 @@ Most of my recent production work lives in private repositories — click any ca
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,python,nodejs&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,python,nodejs&perline=8&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Castro%2Ctailwind%2Cpython%2Cnodejs&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Castro%2Ctailwind%2Cpython%2Cnodejs&perline=8&theme=light" />
     <img alt="Frontend and Languages" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,python,nodejs&perline=8&theme=dark" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,postgres,supabase,docker,linux,nginx,vitest,githubactions&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,postgres,supabase,docker,linux,nginx,vitest,githubactions&perline=8&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Csupabase%2Cdocker%2Clinux%2Cnginx%2Cvitest%2Cgithubactions&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Csupabase%2Cdocker%2Clinux%2Cnginx%2Cvitest%2Cgithubactions&perline=8&theme=light" />
     <img alt="Backend, Data and DevOps" src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,docker,linux,nginx,vitest,githubactions&perline=8&theme=dark" />
   </picture>
 </div>
